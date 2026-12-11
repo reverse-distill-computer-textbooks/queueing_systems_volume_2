@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 190" role="img" aria-labelledby="t d">
+<title id="t">Two different ways of controlling delay</title><desc id="d">A ready queue feeds different time slices on one CPU. A slack budget is divided between two links.</desc>
+<rect width="690" height="190" rx="16" fill="#edf5ff"/>
+<g fill="#163752" font-family="system-ui,sans-serif" font-size="19">
+<text x="26" y="42" font-weight="bold">Changing who waits versus adding capacity</text>
+<text x="26" y="88">Ready jobs</text><text x="200" y="88">→ scheduler →</text><text x="430" y="88">CPU time slices</text>
+<text x="26" y="140">Slack budget</text><text x="200" y="140">→ allocator →</text><text x="430" y="140">Two service rates</text>
+</g></svg>

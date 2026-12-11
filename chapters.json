@@ -1,0 +1,42 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "Chapter 1. The queueing models you need before making design choices",
+    "part": "Models"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "Chapter 2. Choosing a bound or approximation for delay",
+    "part": "Models"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "Chapter 3. Who waits when the queue has priorities?",
+    "part": "Scheduling"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "Chapter 4. Time sharing: multiple users, one capacity budget",
+    "part": "Scheduling"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "Chapter 5. Designing packet networks around work, delay, and cost",
+    "part": "Networks"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "Chapter 6. Learning what an operating packet network actually does",
+    "part": "Networks"
+  },
+  {
+    "file": "chapters/back-matter.md",
+    "title": "Back matter. Checking notation, equations, and provenance",
+    "part": "Back matter"
+  }
+]
